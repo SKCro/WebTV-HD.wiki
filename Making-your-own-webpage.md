@@ -6,25 +6,25 @@ If you'd like to add content to your page, such as text, images, or a YouTube vi
 
 ## Changing the page title
 
-To change the page title, look for the ``<title>`` tag near the top. This is your page's title, and will be reflected on the status bar and in the browser tab.
+To change the page title, look for the ``<title>`` tag near the top and change the text contained within it. This is your page's title, and will be reflected on the status bar and in the browser tab.
 
 ## Adding content to the page
 
-To add content to the page, scroll down until you find "This is a header". Change that header to whatever text you'd like to have as a header. If you'd rather not have a large header, remove the entire ``<h1>`` tag.
+To add content to the page, scroll down until you find "This is a header". Change that text to whatever text you'd like to have as a header. If you'd rather not have header text, remove the entire ``<h1>`` tag.
 
 To add text content to the page, edit what's inside the ``<p>`` tag to fit your liking. To add a new paragraph, add another ``<p>`` tag. Make sure to end each paragraph with ``</p>``.
 
 ### Adding images
 
-To add images to the page, copy the image you'd like to embed to the "images" folder inside the folder you cloned the repo to. Note the file name. Now, go back to the HTML and go to wherever you want the image to be inserted and insert an ``<img>`` tag, and have the ``src`` attribute point to the image name, with ``images\`` preceding it. Add alt text with the ``alt`` attribute. This text appears if the image is unable to load or for people who have screen readers.
+To add images to the page, copy the image you'd like to embed to the "images" folder inside the folder you cloned the repo to. Note the file name. Now, go back to the HTML and go to wherever you want the image to be inserted and insert an ``<img>`` tag, and have the ``src`` attribute point to the image name, with ``images\`` preceding it. Add alt text with the ``alt`` attribute. This text appears if the image is unable to load. It's also read aloud by screen readers.
 
 For example, if you had an image named "Image.png", you'd add this to the code:
 
-``<img src="images\Image.png" alt="Alt text."></img>``
+``<img src="images\Image.png" alt="Alt text. Use this to describe your image."></img>``
 
 If you want to have the image expand when clicked, use this code instead, changing the ``href`` and ``src`` attributes to point to your image:
 
-``<a href="images\Image.png" class=clickable><img src="images\Image.png" alt="Alt text."></img></a>``
+``<a href="images\Image.png" class=clickable><img src="images\Image.png" alt="Alt text. Use this to describe your image."></img></a>``
 
 ### Embedding YouTube videos
 
