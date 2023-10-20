@@ -5,7 +5,7 @@ This document is a ~~hot mess~~ non-definitive list of differences between this 
 - Some effects, like beveled edges, aren't perfect (they're hard to recreate in CSS and SVG).
 - This project is mainly built for widescreen displays and mobile devices (while real WebTV was built for then-standard 4:3 televisions).
 - Gradients are smoother than they were on real WebTV (due to its limited color output).
-- Sidebars take up 15% of the page (45% on mobile) width rather than real WebTV's 25% (which is too much for widescreen).
+- Sidebars take up 15% of the page width (45% on mobile) rather than real WebTV's 25% (which is too much for widescreen).
 - The selection box's white shine is implemented weirdly (because it's hard to recreate).
 - The overall look is not (and probably never will be) 100% accurate to its source material.
 - Possibly more that I can't recall off the top of my head.
