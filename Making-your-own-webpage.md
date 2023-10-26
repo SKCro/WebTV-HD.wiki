@@ -87,6 +87,69 @@ Let's break it down:
 The `class=clickable` bit denotes that the selection box can wrap around the link.
 The `onclick` attribute tells the browser to execute a certain piece of code when the link is clicked. In this case, it uses `linkHandler` to go to `https://google.com`.
 
+### Making tables
+Tables are a bit complicated, but they're relatively easy once you get the hang of them!
+
+Example table:
+```
+<table>
+  <tbody>
+    <tr>
+      <td>Data block 1, row 1</td>
+      <td>Data block 2, row 1</td>
+    </tr>
+    <tr>
+      <td>Data block 1, row 2</td>
+      <td>Data block 2, row 2</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+That first `<table>` tag signifies the start of a table. The `<tbody>` tag signifies the table's **body**, or main contents. `<tr>` and `<td>` are **table row** and **table data** respectively. Many `<td>`s are grouped under a `<tr>`.
+
+If tables are still a bit complicated for you, here are a couple of templates you can modify:
+
+**Table with 3 rows and 2 columns**
+```
+<table>
+  <tbody>
+    <tr>
+      <td>Data column 1, row 1</td>
+      <td>Data column 2, row 1</td>
+    </tr>
+    <tr>
+      <td>Data column 1, row 2</td>
+      <td>Data column 2, row 2</td>
+    </tr>
+    <tr>
+      <td>Data column 1, row 3</td>
+      <td>Data column 2, row 3</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+**Table with 2 rows and 3 columns**
+```
+<table>
+  <tbody>
+    <tr>
+      <td>Data column 1, row 1</td>
+      <td>Data column 2, row 1</td>
+      <td>Data column 3, row 1</td>
+    </tr>
+    <tr>
+      <td>Data column 1, row 2</td>
+      <td>Data column 2, row 2</td>
+      <td>Data column 3, row 2</td>
+    </tr>
+  </tbody>
+</table>
+```
+
+You can put basically anything in a column, not just text.
+
 ### Adding images
 
 To add images to the page, copy the image you'd like to embed to the "images" folder inside the folder you cloned the repo to. Note the file name of the image you copied. Now, go back to the HTML and go to wherever you want the image to be inserted and insert an `<img>` tag, and have the `src` attribute point to the image name, with `images\` preceding it. Add alt text with the `alt` attribute. This text appears if the image is unable to load. It's also read aloud by screen readers.
@@ -99,10 +162,44 @@ If you want to have the image expand when clicked, use this code instead, changi
 ```
 <a href="images\Image.png" class=clickable><img src="images\Image.png" alt="Alt text. Use this to describe your image."></img></a>
 ```
+
+### Embedding audio and video
+
+You can embed audio clips directly onto a page for user playback via the `<audio>` tag.
+(You can't autoplay them unless the user specifically allows that - modern browsers have security policies that prevent autoplay without user consent.)
+
+Example:
+```
+<audio controls src=audio/sound.mp3>This text appears if the browser can't load the audio.</audio>
+```
+Breaking it down:
+* The `controls` attribute tells the browser to show controls. Without it, the audio file will be completely invisible and won't appear on the page.
+* The `src` attribute tells the browser where to find the audio file.
+
+A similar thing can be done for videos, but with the `<video>` tag.
+
+Example:
+```
+<video controls src=videos/video.mp4>This text appears if the browser can't load the video.</video>
+```
+
+This works basically the same as `<audio>`, except that your video will still appear even if you don't add the `controls` attribute (the controls simply won't appear).
+
 ### Embedding YouTube videos
 
 Go to the YouTube video you'd like to embed, and click "Share." Click on "Embed" and paste the embed code into the HTML where you'd like it to appear. If you need it to appear on an new line, put `<br>` before you paste the embed code.
-## Customizing the CSS (the style/theme)
+
+### Adding code comments
+
+You can add code comments by wrapping `<!-- -->` around any text. Anything inside a comment will be ignored by the browser.
+
+Example:
+```
+<!-- This comment won't appear anywhere on the page. -->
+```
+Make sure to close the comment tag properly! Not closing them can end up in the browser treating everything after `<!--` as a comment (even if it's valid HTML), causing half of your page to vanish.
+
+# Customizing the CSS (the style/theme)
 
 If you'd like to customize an aspect of the page that isn't in the HTML, look in the CSS. Most of the main styles are in `style.css`.
 
@@ -114,9 +211,9 @@ An easy way to get started with modifying the CSS is with **Inspect Element**: i
 
 From there, use the element picker to highlight an element and use the CSS inspector at the bottom (or to the side, depending on your browser) to change attributes applied to that element.
 
-This is a great way to mess with the CSS because it displays your changes in real-time as you make them. Don't forget to save your changes when you're done! Press Ctrl+S while focused on the Inspect window - That should save any changes you've made to the CSS.
+This is a great way to mess with the CSS because it displays your changes in real-time as you make them. Don't forget to save your changes when you're done! Press Ctrl+S while focused on the Inspect window - That should save any changes you've made to the CSS. Need to revert your changes? Simply reload the page (provided you haven't saved them yet).
 
-No idea where to start? Here are some common CSS tags to jump-start your ideas:
+No clue where to start? Here are some common CSS tags to jump-start your ideas:
 
 ### `border`
 This is a shorthand tag that defines a border around a certain element. Let's say you want green border that's 2 pixels thick. Your CSS would look like this:
@@ -125,7 +222,12 @@ This is a shorthand tag that defines a border around a certain element. Let's sa
   border: 2px solid green;
 }
 ```
-
+Now, let's say you wanted the border to be 4 pixels thick instead. You would change it to this:
+```
+.green-border {
+  border: 4px solid green;
+}
+```
 
 ### `width`
 This simply specifies the width of an element. May not apply to some elements.
@@ -154,6 +256,16 @@ Example:
 ```
 .white-text {
   color: white;
+}
+```
+
+### `background-color`
+Specifies the background color of the element.
+
+Example:
+```
+.black-background {
+  background-color: black;
 }
 ```
 
@@ -201,8 +313,18 @@ Example:
 <i>This text is in italics.</i>
 ```
 
+### `<hr>`
+Horizontal rule. Adds a thin, horizontal bar to wherever it's placed. Preferably placed after the end of a paragraph. Often used to separate data.
+
+Example:
+```
+<p>This is some text.</p>
+<hr>
+<p>This is some different text that's unrelated to the text above.</p>
+```
+
 ### `<a>`
-Anchor tag. Denotes links.
+Anchor tag. Denotes links to other pages.
 
 Example:
 ```
@@ -267,3 +389,32 @@ Breaking it down:
 * `<tbody>`: Specifies the start of the table's **body**, or content.
 * `<tr>`: Short for "table row". Assigns a particular set of `<td>`s to a row.
 * `<td>`: Short for "table data". Put data inside these - they act as cells.
+
+### `<audio>`
+Used to embed audio files into a page. Add the `controls` attribute to have visible audio controls. Otherwise, the audio controller won't be visible on the page.
+
+Example:
+```
+<audio controls src=audio/sound.mp3>This text appears if the browser can't load the audio.</audio>
+```
+
+### `<video>`
+Embeds a video file onto a page. Won't work for YouTube videos, see the "[Embedding YouTube Videos](#embedding-youtube-videos)" section instead.
+
+Example:
+```
+<video controls src=videos/video.mp4>This text appears if the browser can't load the video.</video>
+```
+
+### `<!-- -->`
+A code comment. Anything inside will be ignored by the browser (anything inside it won't show up on the page). Useful for hiding certain elements temporarily or adding documentation to your code.
+
+Example:
+```
+<!-- This is a code comment that will be ignored by the browser. -->
+```
+
+# Can you make a website for me?
+I don't currently have a page-creation service, but for right now, you can DM me on Discord (`SKCro`) and I'll see what I can do.
+
+I plan to offer a paid service later (although it will be pretty cheap, think $2 per page or something like that).
