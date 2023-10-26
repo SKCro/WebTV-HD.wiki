@@ -15,7 +15,7 @@ For example, if you wanted to have your page name set to "My Website", your code
 
 ## Adding content to the page
 
-You'll want to put your page content inside that big, empty `main-content` div. Remove the first code comment and put stuff there.
+You'll want to put your page content inside that big, empty `main-content` div. Put your page content in there.
 
 To add a header (large yellow text), use `<h1>`-`<h6>`. For example:
 ```
