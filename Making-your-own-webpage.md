@@ -1,4 +1,4 @@
-If you'd like to make your own website using this project, you can modify `MainTemplate.html`. There are plenty of code comments in there that tell you what each element does.
+If you'd like to make your own webpage (or even website) using this project, you can modify `MainTemplate.html`. There are plenty of code comments in there that tell you what each element does.
 
 # Customizing the HTML (adding text and images)
 
@@ -54,11 +54,14 @@ If you need to add a line break mid-paragraph, use `<br>`. This tag doesn't need
 ```
 
 ### Styling certain elements
-Need to style a block of text or other element? Wrap it in a `<div>` and give it a `class`.
+Need to style a block of text or other element? Wrap it in a `<div>` and give it a `class`, like this:
+```
+<div class=class-name-here>This is text inside a div element.</div>
+```
 
 Let's say you want a block of text to have a border around it, and that the `green-border` class specifies a green border that's 2 pixels thick. Your code would look like this:
 ```
-<div class=border>This text has a border around it. <i>Fancy!</i></div>
+<div class=green-border>This text has a border around it. <i>Fancy!</i></div>
 ```
 
 Now, let's say you wanted a blue border that's 4 pixels thick instead. Your code would look like this:
