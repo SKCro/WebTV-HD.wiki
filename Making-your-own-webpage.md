@@ -15,7 +15,7 @@ For example, if you wanted to have your page name set to "My Website", your code
 
 ## Adding content to the page
 
-You'll want to put your page content inside that big, empty `main-content` div. Put your page content in there.
+You'll want to put your page content inside that big, empty `main-content` div. It has blank spaces to fill in.
 
 To add a header (large yellow text), use `<h1>`-`<h6>`. For example:
 ```
@@ -58,7 +58,12 @@ Need to style a block of text or other element? Wrap it in a `<div>` and give it
 ```
 <div class=class-name-here>This is text inside a div element.</div>
 ```
-
+Then style that class using CSS (which will be elaborated on later):
+```
+.class-name {
+  /* Styles go here */
+}
+```
 Let's say you want a block of text to have a border around it, and that the `green-border` class specifies a green border that's 2 pixels thick. Your code would look like this:
 ```
 <div class=green-border>This text has a border around it. <i>Fancy!</i></div>
