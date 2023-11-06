@@ -8,7 +8,7 @@ If you'd like to add content to your page, such as text, images, or a YouTube vi
 
 To change the page title, look for the `<title>` tag near the top and change the text contained within it. This is your page's title, and will be reflected on the status bar and in the browser tab.
 
-For example, if you wanted to have your page name set to "My Website", your code would look like this:
+For example, if you wanted to have your page name set to "My Website!", your code would look like this:
 ```
 <title>My Website!</title>
 ```
@@ -168,7 +168,7 @@ For example, if you had an image named "Image.png", you'd add this to the code:
 ```
 If you want to have the image expand when clicked, use this code instead, putting the path to your image inside the linkHandler function:
 ```
-<img src="images\Image.png" alt="Alt text. Use this to describe your image." class=clickable onclick="linkHandler('images/Image.png');></img>
+<img src="images\Image.png" alt="Alt text. Use this to describe your image." class=clickable onclick="linkHandler('images/Image.png');"></img>
 ```
 
 ### Embedding audio and video
