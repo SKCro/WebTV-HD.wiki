@@ -166,9 +166,9 @@ For example, if you had an image named "Image.png", you'd add this to the code:
 ```
 <img src="images\Image.png" alt="Alt text. Use this to describe your image."></img>
 ```
-If you want to have the image expand when clicked, use this code instead, changing the `href` and `src` attributes to point to your image:
+If you want to have the image expand when clicked, use this code instead, putting the path to your image inside the linkHandler function:
 ```
-<a href="images\Image.png" class=clickable><img src="images\Image.png" alt="Alt text. Use this to describe your image."></img></a>
+<img src="images\Image.png" alt="Alt text. Use this to describe your image." class=clickable onclick="linkHandler('images/Image.png');></img>
 ```
 
 ### Embedding audio and video
