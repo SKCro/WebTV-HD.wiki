@@ -6,7 +6,7 @@ These can generally be added in as normal via an `<input type=text>` tag. Passwo
 
 ### Example:
 ```
-<input type=text name=textboxName placeholder=Placeholder class=input></input>
+<input type=text name=textboxName placeholder=Placeholder class=input>
 ```
 
 ### Result:
@@ -39,7 +39,7 @@ These can generally be added in as normal via an `<input type=checkbox>` tag.
 
 ### Example:
 ```
-<input type=checkbox class=input></input>
+<input type=checkbox class=input>
 ```
 
 ### Result:
@@ -51,7 +51,7 @@ These can generally be added in as normal via an `<input type=radio>` tag.
 
 ### Example:
 ```
-<input type=radio class=input></input>
+<input type=radio class=input>
 ```
 
 ### Result:
