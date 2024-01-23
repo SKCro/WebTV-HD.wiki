@@ -1,3 +1,5 @@
+# NOTE: Since WebTV HD has moved on from being a simple website theme, this info, while it still applies, is not enough to create a full website. I might revamp this page into a full tutorial sometime, but who knows when.
+
 If you'd like to make your own webpage (or even website) using this project, you can modify `MainTemplate.html`. There are plenty of code comments in there that tell you what each element does.
 
 # Customizing the HTML (adding text and images)
