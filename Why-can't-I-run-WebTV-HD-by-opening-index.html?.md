@@ -1,4 +1,4 @@
-It isn't recommended to run WebTV HD by opening `index.html` directly in your browser because of cross-origin problems: any content inside the main iframe is seen as cross-origin, even if it's from the same origin, your local disk. This prevents some features of WebTV HD from functioning as intended (such as the display tag and statusbar audioscope.)
+It isn't recommended to run WebTV HD by opening `index.html` directly in your browser because of cross-origin problems: any content inside the main iframe is seen as cross-origin, even if it's from the same origin, your local disk. This prevents some features of WebTV HD from functioning as intended (such as the statusbar audioscope.)
 
 ## What can I do instead?
 
